@@ -116,3 +116,5 @@ print("transposed:\n", transposed)
 
 # reshape(3, 4) работает, т.к. 3*4 = 12 = числу элементов numbers.
 # reshape(5, 3) вызовет ошибку, т.к. 5*3 = 15 != 12.
+
+print("\nГотово!")

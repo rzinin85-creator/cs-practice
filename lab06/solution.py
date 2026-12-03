@@ -31,4 +31,5 @@ def human_size(n_bytes: int) -> str:
                 return f"{int(size)} Б"
             return f"{size:.1f} {unit}"
         size /= 1024
+        # страховка на случай, если units когда-нибудь расширят
     return f"{int(n_bytes)} Б"
